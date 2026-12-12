@@ -1,0 +1,11 @@
+timestamp_ms,input_mode,reference,transcript,wer,command_type,stt_ms,total_ms,outcome
+Not recorded,ON_DEVICE,"open calculator",Not recorded,Not recorded,open_app,Not recorded,Not recorded,Manually verified (unrecorded)
+Not recorded,ON_DEVICE,"open the camera",Not recorded,Not recorded,open_app,Not recorded,Not recorded,Manually verified (unrecorded)
+Not recorded,ON_DEVICE,"what is my android version",Not recorded,Not recorded,device_info_android_version,Not recorded,Not recorded,Manually verified (unrecorded)
+Not recorded,ON_DEVICE,"how much memory does this phone have",Not recorded,Not recorded,device_info_ram,Not recorded,Not recorded,Manually verified (unrecorded)
+Not recorded,ON_DEVICE,"how much storage is free",Not recorded,Not recorded,device_info_storage,Not recorded,Not recorded,Manually verified (unrecorded)
+Not recorded,ON_DEVICE,"which phone is this",Not recorded,Not recorded,device_info_device_model,Not recorded,Not recorded,Manually verified (unrecorded)
+Not recorded,ON_DEVICE,"help",Not recorded,Not recorded,help,Not recorded,Not recorded,Manually verified (unrecorded)
+Not recorded,ON_DEVICE,"what can you do",Not recorded,Not recorded,help,Not recorded,Not recorded,Manually verified (unrecorded)
+Not recorded,ON_DEVICE,"open settings",Not recorded,Not recorded,open_app,Not recorded,Not recorded,Manually verified (unrecorded)
+Not recorded,ON_DEVICE,"tell me a joke",Not recorded,Not recorded,unknown,Not recorded,Not recorded,Manually verified (unrecorded)
